@@ -1,4 +1,4 @@
-# VendaFácil
+# Margin Hub
 
 Sistema web de gerenciamento de vendas, estoque e controle financeiro para pequenos vendedores online.
 

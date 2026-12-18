@@ -1,6 +1,6 @@
-# Requisitos do VendaFacil
+# Requisitos do Margin Hub
 
-## REquisitos funcionais
+## Reuisitos funcionais
 
 - RF01: O usuário pode criar uma conta e fazer login.
 - RF02: O usuário pode cadastrar produtos.
